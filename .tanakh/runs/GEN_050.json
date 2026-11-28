@@ -1,0 +1,21 @@
+{
+ "book": "GEN",
+ "chapter": 50,
+ "main": "main",
+ "drafts": {
+  "main": {
+   "run": "main@2026-11-17",
+   "label": "main",
+   "model": "claude (model not recorded)",
+   "code": "7275154f",
+   "register": "b34f4c69027d",
+   "built": "2026-11-17",
+   "kind of draft": "main",
+   "screen": {
+    "verbatim": "not needed",
+    "checked": "2026-11-28"
+   },
+   "publisher": "larsgson"
+  }
+ }
+}

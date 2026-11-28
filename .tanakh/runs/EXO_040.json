@@ -1,0 +1,21 @@
+{
+ "book": "EXO",
+ "chapter": 40,
+ "main": "main",
+ "drafts": {
+  "main": {
+   "run": "main@2026-11-16",
+   "label": "main",
+   "model": "claude (model not recorded)",
+   "code": "7275154f",
+   "register": "b34f4c69027d",
+   "built": "2026-11-16",
+   "kind of draft": "main",
+   "screen": {
+    "verbatim": "not needed",
+    "checked": "2026-11-28"
+   },
+   "publisher": "larsgson"
+  }
+ }
+}
