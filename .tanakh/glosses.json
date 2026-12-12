@@ -3,7 +3,7 @@
 "language": "pfl",
 "source": {
 "repo": "larsgson/make-tanakh-work",
-"commit": "7275154f",
+"commit": "d4a28df0",
 "editions": [
 "pfl_BSB"
 ],
@@ -255,8 +255,12 @@
 ],
 "hbo:0157": [
 [
+"hat s lieb gehat",
+2
+],
+[
 "hat lieb gehat",
-4
+2
 ],
 [
 "du lieb hascht",
@@ -854,7 +858,7 @@
 ],
 [
 "in",
-23
+21
 ],
 [
 "em",
@@ -866,15 +870,15 @@
 ],
 [
 "uf",
-14
-],
-[
-"an",
-11
+13
 ],
 [
 "bei",
 10
+],
+[
+"an",
+9
 ]
 ],
 "hbo:0423": [
@@ -1028,7 +1032,7 @@
 "hbo:0518": [
 [
 "wann",
-20
+18
 ],
 [
 "oder",
@@ -1037,6 +1041,10 @@
 [
 "außer",
 4
+],
+[
+"wann s",
+3
 ],
 [
 "net",
@@ -1048,10 +1056,6 @@
 ],
 [
 "im gähedäl",
-2
-],
-[
-"wann s",
 2
 ],
 [
@@ -1122,7 +1126,7 @@
 "hbo:0559": [
 [
 "hat gesaht",
-251
+248
 ],
 [
 "hann gesaht",
@@ -1141,16 +1145,16 @@
 10
 ],
 [
+"hat s gesaht",
+5
+],
+[
 "gesaht hott",
 4
 ],
 [
 "sah",
 4
-],
-[
-"ich sahn",
-3
 ]
 ],
 "hbo:0567": [
@@ -1203,7 +1207,7 @@
 4
 ],
 [
-"mer",
+"si mer",
 1
 ]
 ],
@@ -1654,7 +1658,7 @@
 "hbo:0834": [
 [
 "wo",
-114
+113
 ],
 [
 "was",
@@ -1666,7 +1670,7 @@
 ],
 [
 "weil",
-6
+5
 ],
 [
 "so",
@@ -1711,10 +1715,6 @@
 10
 ],
 [
-"es",
-9
-],
-[
 "eich",
 9
 ],
@@ -1725,6 +1725,10 @@
 [
 "dich",
 5
+],
+[
+"es",
+4
 ],
 [
 "uns",
@@ -1796,7 +1800,11 @@
 ],
 [
 "ner",
-3
+2
+],
+[
+"sinn er",
+1
 ]
 ],
 "hbo:0865": [
@@ -1808,7 +1816,7 @@
 "hbo:0871a": [
 [
 "in",
-181
+180
 ],
 [
 "im",
@@ -1820,7 +1828,7 @@
 ],
 [
 "uf",
-51
+49
 ],
 [
 "am",
@@ -1832,11 +1840,11 @@
 ],
 [
 "iwer",
-27
+26
 ],
 [
 "durch",
-21
+16
 ]
 ],
 "hbo:0871b": [
@@ -1929,7 +1937,7 @@
 3
 ],
 [
-"hat getrennt",
+"hat s getrennt",
 2
 ]
 ],
@@ -1965,12 +1973,12 @@
 14
 ],
 [
-"hat gebrung",
+"komm sinn",
 7
 ],
 [
-"komm sinn",
-7
+"hat gebrung",
+6
 ],
 [
 "bringe",
@@ -2357,7 +2365,7 @@
 1
 ],
 [
-"soll baue",
+"soll s baue",
 1
 ]
 ],
@@ -2379,7 +2387,7 @@
 1
 ],
 [
-"fer",
+"fer s",
 1
 ]
 ],
@@ -3538,7 +3546,7 @@
 ],
 [
 "es",
-120
+77
 ],
 [
 "vum",
@@ -3564,7 +3572,11 @@
 "hbo:1886b": [
 [
 "ob",
-3
+2
+],
+[
+"ob s",
+1
 ],
 [
 "doch",
@@ -3588,10 +3600,6 @@
 ],
 [
 "hascht",
-1
-],
-[
-"hättscht",
 1
 ]
 ],
@@ -3631,16 +3639,16 @@
 ],
 "hbo:1886d": [
 [
-"es",
-25
-],
-[
 "sei",
 17
 ],
 [
 "se",
 11
+],
+[
+"es",
+10
 ],
 [
 "seiner",
@@ -3655,12 +3663,12 @@
 8
 ],
 [
-"seim",
+"hat s",
 6
 ],
 [
-"ne",
-5
+"seim",
+6
 ]
 ],
 "hbo:1886j": [
@@ -3778,7 +3786,7 @@
 ],
 [
 "es",
-4
+3
 ],
 [
 "se",
@@ -3793,15 +3801,15 @@
 1
 ],
 [
+"wie s",
+1
+],
+[
 "ob s",
 1
 ],
 [
 "is",
-1
-],
-[
-"rahab",
 1
 ]
 ],
@@ -3847,15 +3855,15 @@
 9
 ],
 [
-"soll sinn",
-6
-],
-[
 "is komm",
 6
 ],
 [
 "ware",
+5
+],
+[
+"soll sinn",
 5
 ],
 [
@@ -4581,7 +4589,7 @@
 1
 ],
 [
-"hat besprenggelt",
+"hat s besprenggelt",
 1
 ],
 [
@@ -5094,10 +5102,14 @@
 ],
 [
 "hann gedrämt",
-3
+2
 ],
 [
 "ich gedrämt hann",
+1
+],
+[
+"ha mer gedrämt",
 1
 ],
 [
@@ -5531,7 +5543,7 @@
 1
 ],
 [
-"hat geziddert",
+"hat s geziddert",
 1
 ],
 [
@@ -5874,7 +5886,7 @@
 ],
 [
 "mer",
-44
+43
 ],
 [
 "mich",
@@ -6239,15 +6251,15 @@
 ],
 "hbo:3205": [
 [
-"hat uf die welt gebrung",
-3
-],
-[
 "krieht hott",
 2
 ],
 [
 "uf gebrung",
+2
+],
+[
+"hat uf die welt gebrung",
 2
 ],
 [
@@ -6545,7 +6557,7 @@
 ],
 "hbo:3322": [
 [
-"hat ufgestellt",
+"hat s ufgestellt",
 1
 ]
 ],
@@ -6631,7 +6643,7 @@
 1
 ],
 [
-"hat reschbekt krieht",
+"hat s reschbekt krieht",
 1
 ]
 ],
@@ -6787,7 +6799,7 @@
 1
 ],
 [
-"hann erowert",
+"hann s erowert",
 1
 ],
 [
@@ -6976,7 +6988,7 @@
 "hbo:3509a": [
 [
 "wie",
-41
+39
 ],
 [
 "so",
@@ -6991,6 +7003,10 @@
 6
 ],
 [
+"wie s",
+3
+],
+[
 "was",
 2
 ],
@@ -7000,10 +7016,6 @@
 ],
 [
 "um",
-2
-],
-[
-"ungefähr",
 2
 ]
 ],
@@ -7271,7 +7283,7 @@
 1
 ],
 [
-"macht fescht",
+"macht s fescht",
 1
 ]
 ],
@@ -7304,11 +7316,11 @@
 ],
 [
 "weil",
-28
+27
 ],
 [
 "wann",
-7
+6
 ],
 [
 "im gähedäl",
@@ -7593,11 +7605,15 @@
 3
 ],
 [
-"hann zugedeckt",
-2
+"zugedeckt",
+1
 ],
 [
-"zugedeckt",
+"hann zugedeckt",
+1
+],
+[
+"hann s zugedeckt",
 1
 ]
 ],
@@ -7782,7 +7798,7 @@
 "hbo:3807a": [
 [
 "fer",
-102
+97
 ],
 [
 "vor",
@@ -7798,7 +7814,7 @@
 ],
 [
 "fer se",
-22
+21
 ],
 [
 "der",
@@ -8041,7 +8057,7 @@
 ],
 "hbo:3897": [
 [
-"hat abgeleckt",
+"hat s abgeleckt",
 1
 ]
 ],
@@ -8172,14 +8188,18 @@
 "hbo:3947": [
 [
 "hat genumm",
-16
+13
 ],
 [
 "hat geholl",
-10
+8
 ],
 [
 "nemm",
+4
+],
+[
+"hat s genumm",
 4
 ],
 [
@@ -8197,10 +8217,6 @@
 [
 "hann genumm",
 3
-],
-[
-"genumm wor is",
-2
 ]
 ],
 "hbo:3950": [
@@ -8477,11 +8493,11 @@
 8
 ],
 [
-"wie",
-3
+"wer",
+2
 ],
 [
-"wer",
+"wie s",
 2
 ],
 [
@@ -9010,7 +9026,7 @@
 "hbo:4390": [
 [
 "machen voll",
-4
+3
 ],
 [
 "is voll",
@@ -9025,6 +9041,10 @@
 2
 ],
 [
+"machen s voll",
+1
+],
+[
 "do war",
 1
 ],
@@ -9034,10 +9054,6 @@
 ],
 [
 "hat ferdich gemacht",
-1
-],
-[
-"voll war",
 1
 ]
 ],
@@ -9534,18 +9550,22 @@
 "hbo:4672": [
 [
 "hat gefunn",
-4
+3
 ],
 [
 "hann gefunn",
 2
 ],
 [
+"hat s gefunn",
+1
+],
+[
 "ich gefunn",
 1
 ],
 [
-"hann mer gefunn",
+"ha mer gefunn",
 1
 ],
 [
@@ -9558,10 +9578,6 @@
 ],
 [
 "hascht gefunn",
-1
-],
-[
-"gefunn hann",
 1
 ]
 ],
@@ -10237,7 +10253,7 @@
 1
 ],
 [
-"ner verrode",
+"wann er verrode",
 1
 ]
 ],
@@ -10383,7 +10399,7 @@
 1
 ],
 [
-"es",
+"durch s",
 1
 ],
 [
@@ -10441,11 +10457,11 @@
 14
 ],
 [
-"mer",
-7
+"mir",
+5
 ],
 [
-"mir",
+"mer",
 5
 ],
 [
@@ -11161,7 +11177,7 @@
 2
 ],
 [
-"hat gehob",
+"hat s gehob",
 1
 ],
 [
@@ -11240,11 +11256,11 @@
 "hbo:5414": [
 [
 "hat gebb",
-19
+18
 ],
 [
 "gebb",
-11
+10
 ],
 [
 "gebt",
@@ -11263,11 +11279,11 @@
 4
 ],
 [
-"soll gewe",
+"hat s gebb",
 2
 ],
 [
-"hat gesteckt",
+"soll gewe",
 2
 ]
 ],
@@ -12157,12 +12173,16 @@
 ],
 "hbo:5921": [
 [
-"iwer",
-73
+"uf",
+65
 ],
 [
-"uf",
-71
+"iwer",
+60
+],
+[
+"iwer s",
+13
 ],
 [
 "an",
@@ -12183,10 +12203,6 @@
 [
 "um",
 7
-],
-[
-"wäh",
-5
 ]
 ],
 "hbo:5922": [
@@ -12315,11 +12331,11 @@
 9
 ],
 [
-"gäh",
-3
+"zu",
+2
 ],
 [
-"zu",
+"gäh",
 2
 ],
 [
@@ -12332,6 +12348,10 @@
 ],
 [
 "vum",
+1
+],
+[
+"gäh s",
 1
 ]
 ],
@@ -12443,12 +12463,16 @@
 ],
 "hbo:6030": [
 [
-"hat antwort gebb",
-6
-],
-[
 "antwort",
 5
+],
+[
+"hat antwort gebb",
+4
+],
+[
+"hat s antwort gebb",
+2
 ],
 [
 "hat dodruf",
@@ -12469,7 +12493,7 @@
 ],
 "hbo:6031": [
 [
-"hat schlecht behannelt",
+"hat s schlecht behannelt",
 1
 ],
 [
@@ -12774,11 +12798,7 @@
 "hbo:6186": [
 [
 "hat s serechtgeleht",
-1
-],
-[
-"hat serechtgeleht",
-1
+2
 ]
 ],
 "hbo:6189": [
@@ -12828,7 +12848,7 @@
 ],
 [
 "hann gemacht",
-11
+10
 ],
 [
 "mache",
@@ -13252,7 +13272,7 @@
 ],
 [
 "iwer",
-7
+6
 ],
 [
 "erd",
@@ -13541,7 +13561,7 @@
 ],
 "hbo:6561": [
 [
-"hat abgemacht",
+"hat s abgemacht",
 1
 ]
 ],
@@ -13603,7 +13623,7 @@
 2
 ],
 [
-"hat ufgeschlah",
+"hat s ufgeschlah",
 1
 ],
 [
@@ -13807,7 +13827,7 @@
 ],
 "hbo:6696b": [
 [
-"hat geformt",
+"hat s geformt",
 1
 ]
 ],
@@ -13980,7 +14000,11 @@
 "hbo:6817": [
 [
 "hat gekrisch",
-2
+1
+],
+[
+"hat s gekrisch",
+1
 ],
 [
 "hann gekrisch",
@@ -14411,7 +14435,7 @@
 ],
 "hbo:6999": [
 [
-"solle verbrenne",
+"solle s verbrenne",
 1
 ],
 [
@@ -14613,12 +14637,12 @@
 ],
 "hbo:7121": [
 [
-"hat genennt",
+"hat geruf",
 10
 ],
 [
-"hat geruf",
-10
+"hat genennt",
+7
 ],
 [
 "hat gebb",
@@ -14627,6 +14651,10 @@
 [
 "rufe",
 5
+],
+[
+"hat s genennt",
+3
 ],
 [
 "nennt",
@@ -14638,10 +14666,6 @@
 ],
 [
 "hääscht",
-2
-],
-[
-"sollscht nenne",
 2
 ]
 ],
@@ -14900,15 +14924,15 @@
 "hbo:7200": [
 [
 "hat gesiehn",
-23
-],
-[
-"siehn",
-9
+22
 ],
 [
 "gesiehn hat",
 9
+],
+[
+"siehn",
+8
 ],
 [
 "gesiehn",
@@ -15233,11 +15257,15 @@
 ],
 "hbo:7321": [
 [
-"hat gekrisch",
-4
+"hat s gekrisch",
+3
 ],
 [
 "kreischen",
+1
+],
+[
+"hat gekrisch",
 1
 ]
 ],
@@ -15361,7 +15389,7 @@
 ],
 "hbo:7378": [
 [
-"hat gezankt",
+"hat s gezankt",
 1
 ],
 [
@@ -15659,7 +15687,7 @@
 ],
 "hbo:7495": [
 [
-"sinn gehält wor",
+"si mer gehält wor",
 1
 ]
 ],
@@ -16125,15 +16153,15 @@
 ],
 "hbo:7760": [
 [
-"hat gemacht",
-4
-],
-[
 "hat geleht",
 3
 ],
 [
 "leh",
+3
+],
+[
+"hat gemacht",
 3
 ],
 [
@@ -17283,19 +17311,15 @@
 ],
 "hbo:8313": [
 [
+"hat s verbrennt",
+2
+],
+[
 "verbrennen",
 1
 ],
 [
-"hat s verbrennt",
-1
-],
-[
 "sollscht verbrenne",
-1
-],
-[
-"hat verbrennt",
 1
 ]
 ],
