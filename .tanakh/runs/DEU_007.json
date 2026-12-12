@@ -7,13 +7,13 @@
    "run": "main@2026-11-17",
    "label": "main",
    "model": "claude (model not recorded)",
-   "code": "7275154f",
-   "register": "b34f4c69027d",
+   "code": "d4a28df0",
+   "register": "8283e99113f8",
    "built": "2026-11-17",
    "kind of draft": "main",
    "screen": {
     "verbatim": "not needed",
-    "checked": "2026-11-28"
+    "checked": "2026-12-12"
    },
    "publisher": "larsgson"
   }
